@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Calendar Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My Calendar</h1>
+            <p class="subtitle">Powered by Google Calendar</p>
+        </header>
+
+        <main>
+            <div class="calendar-section">
+                <div class="auth-section" id="authSection">
+                    <button id="authorize_button" class="auth-button">Sign in with Google</button>
+                    <button id="signout_button" class="auth-button hidden">Sign Out</button>
+                </div>
+
+                <div id="content" class="hidden">
+                    <div class="calendar-container">
+                        <iframe 
+                            id="calendarFrame"
+                            src="about:blank"
+                            style="border: 0; width: 100%; height: 600px; border-radius: 8px;"
+                            frameborder="0"
+                            scrolling="no">
+                        </iframe>
+                    </div>
+
+                    <div class="events-section">
+                        <h2>Upcoming Events</h2>
+                        <div id="eventsList" class="events-list">
+                            <p class="loading">Loading events...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 My Calendar Website. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="https://apis.google.com/js/api.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
